@@ -28,3 +28,5 @@ Here you can see examples of the graphs produced by `cmake_codemodel_graphs` for
 [GMIC](https://github.com/GreycLab/gmic):
 
 [Libarchive](https://github.com/libarchive/libarchive):
+
+[OGDF](https://www.ogdf.uni-osnabrueck.de/) ([github page](https://github.com/ogdf/ogdf)):
