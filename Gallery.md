@@ -18,3 +18,13 @@ Here you can see examples of the graphs produced by `cmake_codemodel_graphs` for
 [Blender](https://developer.blender.org/docs/handbook/building_blender/linux/) ([Git repository](https://projects.blender.org/blender/blender.git)):
 
 [Medusa](https://github.com/wisk/medusa) disassembler:
+
+[`nlohmann_json`](https://github.com/nlohmann/json):
+
+[Cap’n Proto](https://capnproto.org/) ([github page](https://github.com/capnproto/capnproto)):
+
+[Darktable](https://github.com/darktable-org/darktable):
+
+[GMIC](https://github.com/GreycLab/gmic):
+
+[Libarchive](https://github.com/libarchive/libarchive):
