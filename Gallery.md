@@ -45,7 +45,7 @@ Here you can see examples of the graphs produced by `cmake_codemodel_graphs` for
 
 Niels Lohmann' [json](https://github.com/nlohmann/json):
 
-<img width="100%" alt="targetgraph-_nlohman_json" src="https://github.com/user-attachments/assets/749ae438-56ec-4f97-af2b-daf7fc73faf4" />
+<img width="100%" alt="targetgraph-_nlohman_json" src="https://github.com/user-attachments/assets/cc86b9bf-b723-4954-aa40-3921583f9287" />
 
 [Cap’n Proto](https://capnproto.org/) ([github page](https://github.com/capnproto/capnproto)):
 
