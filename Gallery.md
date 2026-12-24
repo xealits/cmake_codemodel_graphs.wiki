@@ -43,7 +43,7 @@ Here you can see examples of the graphs produced by `cmake_codemodel_graphs` for
 <img width="50%" alt="targetgraph-_medusa" src="https://github.com/user-attachments/assets/44fc8fb6-cee7-43f7-83fa-6bb2a2e857ca" />
 
 
-[`nlohmann_json`](https://github.com/nlohmann/json):
+Niels Lohmann' [json](https://github.com/nlohmann/json):
 
 <img width="100%" alt="targetgraph-_nlohman_json" src="https://github.com/user-attachments/assets/749ae438-56ec-4f97-af2b-daf7fc73faf4" />
 
