@@ -7,66 +7,77 @@ Here you can see examples of the graphs produced by `cmake_codemodel_graphs` for
 
 [CMake](https://github.com/Kitware/CMake/) itself:
 
-<img width="100%" alt="targetgraph-_cmake" src="https://github.com/user-attachments/assets/a40ee46b-67e3-4df4-bcf3-e8bc16914d57" />
+<img width="100%" alt="targetgraph-_cmake" src="https://github.com/user-attachments/assets/610659a3-6e47-49bb-ba40-12d372ad063d" />
+
 
 [RocksDB](https://github.com/meta/rocksdb):
 
-<img width="100%" alt="targetgraph-Debug_rocksdb" src="https://github.com/user-attachments/assets/d70e723c-a483-41ed-a491-5cf4e5714a30" />
+<img width="100%" alt="targetgraph-Debug_rocksdb" src="https://github.com/user-attachments/assets/a0988541-85af-40b5-80b8-1d6a5c885e6f" />
+
+
 
 [MFEM](https://github.com/mfem/mfem/):
 
-<img width="100%" alt="targetgraph-Release_mfem" src="https://github.com/user-attachments/assets/b5e7e91b-a006-4b12-9382-e3969be06464" />
+<img width="100%" alt="targetgraph-Release_mfem" src="https://github.com/user-attachments/assets/d1762829-1873-4a65-bfed-abec39ba68d0" />
+
+
 
 [YARR](https://gitlab.cern.ch/YARR/YARR):
 
-<img width="100%" alt="targetgraph-_Yarr" src="https://github.com/user-attachments/assets/c889525e-9258-40c0-a5a1-47b5e4488e3d" />
+<img width="100%" alt="targetgraph-_Yarr" src="https://github.com/user-attachments/assets/2053fdbd-737c-498a-a4b3-b08eb51a2bca" />
+
+
 
 [GoogleTest](https://github.com/google/googletest):
 
-<img width="50%" alt="targetgraph-_gtest" src="https://github.com/user-attachments/assets/ddc7bd13-b2b6-4f22-97eb-791c130f2ec5" />
+<img width="50%" alt="targetgraph-_gtest" src="https://github.com/user-attachments/assets/c8eb05b7-9890-435a-986a-c23f48d0516e" />
+
 
 [Abseil](https://github.com/abseil/abseil-cpp):
 
-<img width="100%" alt="targetgraph-_abseil" src="https://github.com/user-attachments/assets/1807f443-9f8e-4234-9dbf-dc6b170ec493" />
+<img width="100%" alt="targetgraph-_abseil" src="https://github.com/user-attachments/assets/7ca8b071-9d57-46b4-88d3-7ea66d6d4975" />
+
 
 [FreeCAD](https://github.com/freecad/freecad):
 
-<img width="100%" alt="targetgraph-Release_freecad" src="https://github.com/user-attachments/assets/42e15121-4a21-40fb-88ca-b3ccd3447ded" />
+<img width="100%" alt="targetgraph-Release_freecad" src="https://github.com/user-attachments/assets/bd67144b-0b62-41ab-943c-e0f11a316044" />
 
 
 [Blender](https://developer.blender.org/docs/handbook/building_blender/linux/) ([Git repository](https://projects.blender.org/blender/blender.git)):
 
-<img width="100%" alt="targetgraph-Release_blender" src="https://github.com/user-attachments/assets/dc081cd7-3005-4733-b937-1bcf9bcc4201" />
+<img width="100%" alt="targetgraph-Release_blender" src="https://github.com/user-attachments/assets/a6a3c25c-7e15-4038-b371-4e41352f0d18" />
 
 [Medusa](https://github.com/wisk/medusa) disassembler:
 
-<img width="50%" alt="targetgraph-_medusa" src="https://github.com/user-attachments/assets/44fc8fb6-cee7-43f7-83fa-6bb2a2e857ca" />
+
+<img width="50%" alt="targetgraph-_medusa" src="https://github.com/user-attachments/assets/3ceea3c7-f6e2-44bf-a257-c5451806ef8d" />
 
 
 Niels Lohmann' [json](https://github.com/nlohmann/json):
 
-<img width="100%" alt="targetgraph-_nlohman_json" src="https://github.com/user-attachments/assets/cc86b9bf-b723-4954-aa40-3921583f9287" />
+<img width="100%" alt="targetgraph-_nlohman_json" src="https://github.com/user-attachments/assets/fb3ac41a-2476-4dc9-9154-938f67c4f592" />
+
 
 [Cap’n Proto](https://capnproto.org/) ([github page](https://github.com/capnproto/capnproto)):
 
-<img width="100%" alt="targetgraph-_capnproto" src="https://github.com/user-attachments/assets/c066fc6c-f723-4e65-a942-8a4ef5bc0bcb" />
+<img width="100%" alt="targetgraph-_capnproto" src="https://github.com/user-attachments/assets/08c46dc3-2028-4fa9-9414-1fbd7c620733" />
 
 
 [Darktable](https://github.com/darktable-org/darktable):
 
-<img width="100%" alt="targetgraph-RelWithDebInfo_darktable" src="https://github.com/user-attachments/assets/3f15ff7f-1c70-4013-8151-2fb229a59cf0" />
+<img width="100%" alt="targetgraph-RelWithDebInfo_darktable" src="https://github.com/user-attachments/assets/d3fad979-6537-4186-b887-13bbf81cd4c6" />
 
 
 [GMIC](https://github.com/GreycLab/gmic):
 
-<img width="50%" alt="targetgraph-Release_gmic" src="https://github.com/user-attachments/assets/a250f889-9ffc-4420-acec-4efe357d47c6" />
+<img width="50%" alt="targetgraph-Release_gmic" src="https://github.com/user-attachments/assets/3b8752f2-a1b5-445e-88df-deeb778c6230" />
 
 
 [Libarchive](https://github.com/libarchive/libarchive):
 
-<img width="100%" alt="targetgraph-Debug_libarchive" src="https://github.com/user-attachments/assets/042d77a2-937f-4eb6-9da2-7d2791ac2440" />
+<img width="100%" alt="targetgraph-Debug_libarchive" src="https://github.com/user-attachments/assets/331231f6-5038-4cd7-a79b-6495d984f3b5" />
 
 
 [OGDF](https://www.ogdf.uni-osnabrueck.de/) ([github page](https://github.com/ogdf/ogdf)):
 
-<img width="100%" alt="targetgraph-Release_ogdf" src="https://github.com/user-attachments/assets/9ba1b648-6379-4039-a682-8473d15d9546" />
+<img width="100%" alt="targetgraph-Release_ogdf" src="https://github.com/user-attachments/assets/72ee6e67-877c-4e34-b0f2-84f436d537c2" />
